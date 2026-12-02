@@ -1,0 +1,1077 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Data Deletion | MASTERBREESEZ ADS OS</title>
+
+<meta name="description"
+content="User Data Deletion Instructions for MASTERBREESEZ ADS OS. Learn how to request deletion of your personal data and revoke connected platform permissions.">
+
+<style>
+
+:root {
+  --blue: #0866FF;
+  --dark: #1D1D1F;
+  --gray: #6E6E73;
+  --background: #F5F5F7;
+  --white: #FFFFFF;
+  --line: #E5E5EA;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 110px;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--dark);
+  font-family: -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,0.97);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(20px);
+}
+
+.navbar {
+  max-width: 1120px;
+  margin: auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.brand span {
+  color: var(--blue);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--blue);
+}
+
+.hero {
+  padding: 75px 24px 65px;
+  background: var(--white);
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-icon {
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  background: #EDF4FF;
+  color: var(--blue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 24px;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(36px, 6vw, 62px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  margin: 18px 0;
+}
+
+.subtitle {
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 12px auto;
+  color: var(--gray);
+}
+
+.date {
+  font-size: 13px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 34px;
+  margin-bottom: 20px;
+}
+
+.section-number {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+h2 {
+  margin: 8px 0 20px;
+  font-size: 25px;
+  line-height: 1.45;
+  letter-spacing: -0.5px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+p, li {
+  color: #424245;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+a {
+  color: var(--blue);
+  overflow-wrap: anywhere;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.step:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.step-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.step-content p {
+  margin: 8px 0;
+}
+
+.info-box {
+  background: var(--background);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 18px 0;
+}
+
+.notice {
+  border: 1px solid #D6E5FC;
+  background: #F5F9FF;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 18px 0;
+}
+
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  border-radius: 30px;
+  padding: 13px 26px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 8px 4px;
+  text-align: center;
+}
+
+.button:hover {
+  background: #0054D1;
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+
+.button-outline:hover {
+  background: #EDF4FF;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.contact {
+  text-align: center;
+}
+
+.email {
+  font-size: clamp(16px, 4vw, 24px);
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  color: var(--gray);
+  font-size: 13px;
+}
+
+footer p {
+  color: var(--gray);
+}
+
+@media (max-width: 700px) {
+
+  .hero {
+    padding: 45px 20px;
+  }
+
+  section {
+    padding: 24px;
+    border-radius: 16px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  .step {
+    gap: 12px;
+  }
+
+  .step-number {
+    min-width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .button {
+    margin: 6px 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="navbar">
+
+    <div class="brand">
+      MASTERBREESEZ <span>ADS OS</span>
+    </div>
+
+    <nav aria-label="เมนูหลัก">
+
+      <a href="./">
+        Privacy Policy
+      </a>
+
+      <a href="./data-deletion.html"
+         class="active"
+         aria-current="page">
+        Data Deletion
+      </a>
+
+      <a href="#contact">
+        Contact
+      </a>
+
+      <a href="#english" lang="en">
+        English
+      </a>
+
+    </nav>
+
+  </div>
+</header>
+
+<div class="hero">
+
+  <div class="hero-icon" aria-hidden="true">
+
+    <svg width="38" height="38"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.6"
+      stroke-linecap="round"
+      stroke-linejoin="round">
+
+      <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+      <path d="m9 12 2 2 4-4"/>
+
+    </svg>
+
+  </div>
+
+  <div class="eyebrow">
+    MASTERBREESEZ ADS OS
+  </div>
+
+  <h1>User Data Deletion</h1>
+
+  <div class="subtitle">
+    คำแนะนำในการขอลบข้อมูลผู้ใช้
+  </div>
+
+  <p>
+    ผู้ใช้งานสามารถขอให้ลบข้อมูลส่วนบุคคล
+    และข้อมูลที่เชื่อมต่อกับระบบ
+    MASTERBREESEZ ADS OS
+    ตามสิทธิ์และเงื่อนไขที่กฎหมายกำหนด
+  </p>
+
+  <p class="date">
+    Last updated: December 2, 2026
+    | ปรับปรุงล่าสุด 2 ธันวาคม 2569
+  </p>
+
+  <a class="button"
+     href="#deletion-steps">
+    ขั้นตอนการขอลบข้อมูล
+  </a>
+
+  <a class="button button-outline"
+     href="#english">
+    English Instructions
+  </a>
+
+</div>
+
+<main class="container">
+
+<section>
+
+  <span class="section-number">SECTION 01</span>
+
+  <h2>
+    เกี่ยวกับการลบข้อมูล | About Data Deletion
+  </h2>
+
+  <p>
+    MASTERBREESEZ ADS OS หรือ M OS
+    เป็นระบบสนับสนุนการบริหารจัดการการตลาดดิจิทัล
+    การวิเคราะห์โฆษณา การจัดการข้อมูลลูกค้า
+    และการประมวลผลข้อมูลตามสิทธิ์ที่ได้รับอนุญาต
+  </p>
+
+  <p>
+    ผู้ใช้งานและเจ้าของข้อมูลส่วนบุคคล
+    สามารถยื่นคำขอลบข้อมูลที่อยู่ภายใต้
+    การควบคุมของระบบได้
+    โดยผู้ให้บริการจะตรวจสอบและดำเนินการ
+    ตามข้อกำหนดของแพลตฟอร์ม
+    และกฎหมายคุ้มครองข้อมูลส่วนบุคคลที่เกี่ยวข้อง
+  </p>
+
+  <p>
+    หน้านี้เป็นคำแนะนำสำหรับการยื่นคำขอลบข้อมูล
+    ไม่ใช่ระบบลบข้อมูลอัตโนมัติ
+  </p>
+
+</section>
+
+<section>
+
+  <span class="section-number">SECTION 02</span>
+
+  <h2>
+    ข้อมูลที่สามารถขอลบได้
+  </h2>
+
+  <p>
+    ขึ้นอยู่กับบริการที่เปิดใช้งานจริง
+    และสิทธิ์ของผู้ยื่นคำขอ
+    ข้อมูลที่อาจอยู่ในขอบเขตการลบ ได้แก่
+  </p>
+
+  <ul>
+
+    <li>
+      ข้อมูลบัญชีผู้ใช้งานและข้อมูลโปรไฟล์
+    </li>
+
+    <li>
+      ชื่อ อีเมล และข้อมูลติดต่อส่วนบุคคล
+    </li>
+
+    <li>
+      ข้อมูลการเชื่อมต่อ Facebook และ Meta
+    </li>
+
+    <li>
+      ข้อมูลบัญชีโฆษณาที่เกี่ยวข้องกับผู้ร้องขอ
+      เฉพาะส่วนที่มีสิทธิ์ขอลบ
+    </li>
+
+    <li>
+      ข้อมูลจาก Facebook Pages และ Instagram
+      ที่จัดเก็บไว้ในระบบ
+    </li>
+
+    <li>
+      ข้อมูลการสนทนาจาก Messenger,
+      Instagram Direct และ WhatsApp Business
+    </li>
+
+    <li>
+      ข้อมูลลูกค้าจาก Lead Ads
+    </li>
+
+    <li>
+      ข้อมูลส่วนบุคคลในระบบ CRM
+      และประวัติการติดตามลูกค้า
+    </li>
+
+    <li>
+      ข้อมูลการนัดหมายและการติดต่อ
+    </li>
+
+    <li>
+      ข้อมูลที่ได้จากการเชื่อมต่อ API
+      ซึ่งไม่มีความจำเป็นต้องจัดเก็บอีกต่อไป
+    </li>
+
+    <li>
+      โทเคนและข้อมูลการอนุญาตเข้าถึง
+      ที่เกี่ยวข้องกับบัญชีของผู้ร้องขอ
+    </li>
+
+  </ul>
+
+  <div class="notice">
+
+    <strong>
+      ขอบเขตการลบข้อมูล
+    </strong>
+
+    <p>
+      การขอลบข้อมูลจะไม่ส่งผลให้ข้อมูลของธุรกิจอื่น
+      หรือผู้ใช้งานรายอื่นถูกลบโดยไม่ได้รับอนุญาต
+      และไม่รวมข้อมูลที่ผู้ให้บริการจำเป็นต้องเก็บรักษา
+      ตามหน้าที่ทางกฎหมาย
+    </p>
+
+  </div>
+
+</section>
+
+<section id="deletion-steps">
+
+  <span class="section-number">SECTION 03</span>
+
+  <h2>
+    ขั้นตอนการขอลบข้อมูล
+  </h2>
+
+  <div class="step">
+
+    <div class="step-number">1</div>
+
+    <div class="step-content">
+
+      <h3>
+        ส่งคำขอลบข้อมูล
+      </h3>
+
+      <p>
+        ส่งอีเมลถึงผู้ดูแลระบบที่
+      </p>
+
+      <a href="mailto:masterbreesez@gmail.com">
+        masterbreesez@gmail.com
+      </a>
+
+      <div class="info-box">
+
+        <strong>หัวข้ออีเมล</strong>
+
+        <p>
+          Data Deletion Request -
+          MASTERBREESEZ ADS OS
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <div class="step-number">2</div>
+
+    <div class="step-content">
+
+      <h3>
+        ระบุข้อมูลที่จำเป็น
+      </h3>
+
+      <ul>
+
+        <li>
+          ชื่อผู้ใช้งานหรือชื่อเจ้าของข้อมูล
+        </li>
+
+        <li>
+          อีเมลที่เกี่ยวข้องกับบัญชี
+        </li>
+
+        <li>
+          ชื่อบริษัท คลินิก หรือเพจที่เกี่ยวข้อง
+          หากมี
+        </li>
+
+        <li>
+          ประเภทข้อมูลที่ต้องการให้ลบ
+        </li>
+
+        <li>
+          รายละเอียดคำขอเพิ่มเติม
+          เพื่อช่วยระบุข้อมูลที่เกี่ยวข้อง
+        </li>
+
+      </ul>
+
+      <p>
+        ไม่ต้องส่งรหัสผ่าน Access Token,
+        API Key, ข้อมูลบัตรประชาชน
+        หรือข้อมูลสุขภาพผ่านอีเมลโดยไม่จำเป็น
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <div class="step-number">3</div>
+
+    <div class="step-content">
+
+      <h3>
+        ตรวจสอบตัวตนและสิทธิ์
+      </h3>
+
+      <p>
+        ผู้ดูแลระบบจะตรวจสอบความถูกต้องของคำขอ
+        ตัวตนของผู้ร้องขอ และสิทธิ์ในการเข้าถึง
+        หรือลบข้อมูลดังกล่าว
+        เพื่อป้องกันการลบข้อมูลโดยบุคคล
+        ที่ไม่ได้รับอนุญาต
+      </p>
+
+      <p>
+        หากจำเป็นต้องขอข้อมูลเพิ่มเติม
+        จะจำกัดเฉพาะข้อมูลที่จำเป็น
+        ต่อการตรวจสอบคำขอเท่านั้น
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <div class="step-number">4</div>
+
+    <div class="step-content">
+
+      <h3>
+        ดำเนินการลบข้อมูล
+      </h3>
+
+      <p>
+        เมื่อยืนยันคำขอแล้ว
+        ผู้ให้บริการจะดำเนินการลบ ทำลาย
+        หรือทำให้ข้อมูลไม่สามารถระบุตัวบุคคลได้
+        ตามขอบเขตสิทธิ์และข้อกำหนดที่เกี่ยวข้อง
+      </p>
+
+      <p>
+        กรณีข้อมูลอยู่ภายใต้การควบคุมของคลินิก
+        หรือธุรกิจที่ใช้บริการ M OS
+        ผู้ให้บริการจะประสานงานกับองค์กรดังกล่าว
+        ตามบทบาทและหน้าที่ในการประมวลผลข้อมูล
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="step">
+
+    <div class="step-number">5</div>
+
+    <div class="step-content">
+
+      <h3>
+        แจ้งผลการดำเนินการ
+      </h3>
+
+      <p>
+        ผู้ให้บริการจะแจ้งผลการดำเนินการ
+        ผ่านช่องทางติดต่อของผู้ร้องขอ
+        ภายในระยะเวลาที่กฎหมายและข้อกำหนด
+        ของแพลตฟอร์มกำหนด
+      </p>
+
+      <p>
+        หากมีข้อจำกัดทางกฎหมาย
+        หรือข้อมูลบางประเภทไม่สามารถลบได้
+        ผู้ให้บริการจะแจ้งเหตุผล
+        ตามความเหมาะสม
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <span class="section-number">SECTION 04</span>
+
+  <h2>
+    การยกเลิกการเชื่อมต่อ Meta
+  </h2>
+
+  <p>
+    ผู้ใช้งานสามารถเพิกถอนสิทธิ์ที่เคยอนุญาต
+    ให้ MASTERBREESEZ ADS OS เข้าถึงข้อมูล
+    ผ่านการตั้งค่าบัญชี Facebook
+    หรือการตั้งค่าธุรกิจ Meta
+  </p>
+
+  <ol>
+
+    <li>
+      เข้าสู่บัญชี Facebook ของคุณ
+    </li>
+
+    <li>
+      ไปที่การตั้งค่าและความเป็นส่วนตัว
+    </li>
+
+    <li>
+      ค้นหาเมนูแอปและเว็บไซต์
+      หรือการผสานการทำงานทางธุรกิจ
+    </li>
+
+    <li>
+      เลือกแอปที่เกี่ยวข้องกับ
+      MASTERBREESEZ ADS OS
+      หรือ G1 Dashboard Read Only
+    </li>
+
+    <li>
+      เลือกยกเลิกหรือลบสิทธิ์การเชื่อมต่อ
+      ตามตัวเลือกที่ Meta แสดง
+    </li>
+
+  </ol>
+
+  <a class="button button-outline"
+     href="https://www.facebook.com/settings/?tab=applications"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    Facebook App Settings
+
+  </a>
+
+  <a class="button button-outline"
+     href="https://business.facebook.com/settings/"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    Meta Business Settings
+
+  </a>
+
+  <div class="notice">
+
+    <strong>โปรดทราบ</strong>
+
+    <p>
+      การเพิกถอนสิทธิ์จะจำกัดการเข้าถึงข้อมูลใหม่
+      ภายใต้สิทธิ์ที่ถูกยกเลิก
+      แต่ไม่ได้หมายความว่าข้อมูลเดิมที่จัดเก็บไว้
+      ใน M OS จะถูกลบโดยอัตโนมัติ
+    </p>
+
+    <p>
+      หากต้องการลบข้อมูลที่จัดเก็บไว้ก่อนหน้า
+      กรุณาส่งคำขอลบข้อมูลผ่านอีเมลเพิ่มเติม
+    </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <span class="section-number">SECTION 05</span>
+
+  <h2>
+    ข้อจำกัดและการเก็บรักษาข้อมูล
+  </h2>
+
+  <p>
+    การลบข้อมูลภายใน MASTERBREESEZ ADS OS
+    ไม่ได้หมายความว่าข้อมูลต้นฉบับที่อยู่บน
+    Facebook, Instagram, WhatsApp,
+    Google หรือแพลตฟอร์มภายนอกอื่น
+    จะถูกลบโดยอัตโนมัติ
+  </p>
+
+  <p>
+    ข้อมูลบางประเภทอาจจำเป็นต้องเก็บรักษา
+    ตามข้อกำหนดทางกฎหมาย
+    การรักษาความปลอดภัย
+    การตรวจสอบธุรกรรม
+    หรือการใช้สิทธิเรียกร้องตามกฎหมาย
+    เท่าที่จำเป็นและได้รับอนุญาต
+  </p>
+
+  <p>
+    สำหรับข้อมูลในระบบสำรอง
+    หากมีการจัดเก็บไว้
+    จะต้องได้รับการจัดการตามนโยบายการเก็บรักษา
+    และวงจรการลบข้อมูลของระบบ
+    โดยจำกัดการเข้าถึงอย่างเหมาะสม
+  </p>
+
+</section>
+
+<section>
+
+  <span class="section-number">SECTION 06</span>
+
+  <h2>
+    การคุ้มครองข้อมูลส่วนบุคคล
+  </h2>
+
+  <p>
+    ผู้ให้บริการจะดำเนินการเกี่ยวกับคำขอลบข้อมูล
+    ภายใต้พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล
+    พ.ศ. 2562
+    และกฎหมายหรือข้อกำหนดของแพลตฟอร์มที่เกี่ยวข้อง
+  </p>
+
+  <p>
+    ผู้ใช้งานสามารถศึกษารายละเอียดเกี่ยวกับ
+    การเก็บรวบรวม การใช้ การเปิดเผยข้อมูล
+    และสิทธิของเจ้าของข้อมูลเพิ่มเติมได้จาก
+    นโยบายความเป็นส่วนตัว
+  </p>
+
+  <a class="button button-outline"
+     href="./">
+
+    Privacy Policy |
+    นโยบายความเป็นส่วนตัว
+
+  </a>
+
+</section>
+
+<section id="english" lang="en">
+
+  <span class="section-number">SECTION 07</span>
+
+  <h2>
+    English User Data Deletion Instructions
+  </h2>
+
+  <p>
+    MASTERBREESEZ ADS OS provides digital marketing,
+    advertising management, analytics and authorized
+    business data processing services.
+  </p>
+
+  <p>
+    Users and data subjects may request deletion
+    of personal data associated with their use
+    of our application, subject to applicable
+    laws and platform requirements.
+  </p>
+
+  <h3>Step 1: Submit a request</h3>
+
+  <p>
+    Email your deletion request to:
+    <a href="mailto:masterbreesez@gmail.com">
+      masterbreesez@gmail.com
+    </a>
+  </p>
+
+  <div class="info-box">
+
+    <strong>Email subject:</strong>
+
+    <p>
+      Data Deletion Request -
+      MASTERBREESEZ ADS OS
+    </p>
+
+  </div>
+
+  <h3>Step 2: Provide relevant information</h3>
+
+  <ul>
+
+    <li>Your name or account name.</li>
+
+    <li>Your account email address.</li>
+
+    <li>
+      The relevant business or Facebook Page,
+      if applicable.
+    </li>
+
+    <li>
+      The scope and categories of data
+      you wish to have deleted.
+    </li>
+
+    <li>
+      Additional information necessary
+      to identify your request.
+    </li>
+
+  </ul>
+
+  <p>
+    Do not send passwords, API keys,
+    access tokens or unnecessary sensitive
+    personal information.
+  </p>
+
+  <h3>Step 3: Identity verification</h3>
+
+  <p>
+    We will verify your identity and authority
+    to request deletion before processing
+    your request.
+  </p>
+
+  <h3>Step 4: Data deletion</h3>
+
+  <p>
+    Following verification, we will process
+    your request in accordance with applicable
+    laws, contractual obligations and platform
+    requirements.
+  </p>
+
+  <p>
+    Where data is controlled by a client
+    organization, we will coordinate with
+    that organization as appropriate.
+  </p>
+
+  <p>
+    Certain information may be retained
+    when necessary to comply with legal
+    obligations or other lawful retention
+    requirements.
+  </p>
+
+  <h3>Step 5: Confirmation</h3>
+
+  <p>
+    We will notify you of the outcome
+    through your provided contact information
+    within the applicable legal and platform
+    requirements.
+  </p>
+
+  <h3>Revoking Meta permissions</h3>
+
+  <p>
+    You may also revoke application permissions
+    through your Facebook account settings
+    or Meta Business Settings.
+  </p>
+
+  <p>
+    Revoking permissions does not automatically
+    delete previously stored data.
+    Please submit a separate deletion request
+    if you wish to have such data removed
+    from MASTERBREESEZ ADS OS.
+  </p>
+
+  <p>
+    Deletion from our application does not
+    automatically delete original content
+    or records stored by Facebook, Instagram,
+    WhatsApp or other third-party platforms.
+  </p>
+
+  <p>
+    For further information, please refer
+    to our Privacy Policy.
+  </p>
+
+  <a class="button button-outline"
+     href="./">
+
+    View Privacy Policy
+
+  </a>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <span class="section-number">CONTACT US</span>
+
+  <h2>
+    ติดต่อผู้ดูแลระบบ
+  </h2>
+
+  <p>
+    สำหรับการขอลบข้อมูลส่วนบุคคล
+    การเพิกถอนสิทธิ์การเข้าถึง
+    และข้อสอบถามเกี่ยวกับความเป็นส่วนตัว
+  </p>
+
+  <strong>MASTERBREESEZ ADS OS</strong>
+
+  <p class="email">
+
+    <a href="mailto:masterbreesez@gmail.com">
+      masterbreesez@gmail.com
+    </a>
+
+  </p>
+
+  <a class="button"
+     href="mailto:masterbreesez@gmail.com?subject=Data%20Deletion%20Request%20-%20MASTERBREESEZ%20ADS%20OS&amp;body=Name%3A%0AAccount%20Email%3A%0ABusiness%20or%20Page%3A%0AData%20to%20Delete%3A%0AAdditional%20Details%3A">
+
+    Request Data Deletion |
+    ส่งคำขอลบข้อมูล
+
+  </a>
+
+  <p class="date">
+    ปุ่มนี้จะเปิดโปรแกรมอีเมลของคุณ
+    กรุณาตรวจสอบรายละเอียดและกดส่งอีเมล
+    เพื่อยื่นคำขอ
+  </p>
+
+</section>
+
+</main>
+
+<footer>
+
+  <strong>MASTERBREESEZ ADS OS</strong>
+
+  <p>
+    Marketing Intelligence &amp;
+    Business Management
+  </p>
+
+  <p>
+
+    <a href="./">Privacy Policy</a>
+
+    &nbsp; | &nbsp;
+
+    <a href="./data-deletion.html">
+      Data Deletion
+    </a>
+
+    &nbsp; | &nbsp;
+
+    <a href="#contact">Contact</a>
+
+  </p>
+
+  <p>
+    © 2026 MASTERBREESEZ ADS OS.
+    All rights reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>
