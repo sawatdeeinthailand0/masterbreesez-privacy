@@ -3,307 +3,983 @@
 <html lang="th">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy | MASTERBREESEZ Ads OS</title>
-<meta name="description" content="Privacy Policy and Data Deletion Instructions for MASTERBREESEZ Ads OS">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Privacy Policy | MASTERBREESEZ ADS OS</title>
+
+<meta name="description" content="Privacy Policy and User Data Deletion Instructions for MASTERBREESEZ ADS OS">
+
 <style>
 :root {
-  color-scheme: light;
   --blue: #0866ff;
-  --ink: #1d1d1f;
-  --muted: #6e6e73;
+  --dark: #1d1d1f;
+  --gray: #6e6e73;
   --line: #e5e5ea;
+  --background: #f5f5f7;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
 body {
   margin: 0;
-  background: #f5f5f7;
-  color: var(--ink);
+  color: var(--dark);
+  background: var(--background);
   font-family: -apple-system, BlinkMacSystemFont,
-    "Segoe UI", Tahoma, sans-serif;
-  line-height: 1.8;
+    "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.85;
 }
+
 header {
-  background: rgba(255,255,255,.96);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,0.97);
   border-bottom: 1px solid var(--line);
-  padding: 18px 6%;
+  backdrop-filter: blur(20px);
+}
+
+.nav {
+  max-width: 1120px;
+  margin: auto;
+  padding: 18px 24px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 16px;
+  flex-wrap: wrap;
 }
+
 .brand {
-  font-size: 20px;
+  font-size: 16px;
   font-weight: 800;
-  letter-spacing: -1px;
+  letter-spacing: -0.4px;
 }
-.brand span { color: var(--blue); }
-nav { display: flex; gap: 18px; }
-a { color: var(--blue); text-decoration: none; }
-a:hover { text-decoration: underline; }
-main { max-width: 960px; margin: auto; padding: 64px 24px; }
-.hero { padding: 20px 0 42px; }
+
+.brand span {
+  color: var(--blue);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dark);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+.hero {
+  background: #ffffff;
+  padding: 80px 24px 65px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
 .eyebrow {
   color: var(--blue);
-  font-weight: 700;
   font-size: 12px;
+  font-weight: 800;
   letter-spacing: 2px;
 }
+
 h1 {
-  font-size: clamp(34px, 6vw, 58px);
-  letter-spacing: -2px;
+  font-size: clamp(34px, 6vw, 64px);
   line-height: 1.15;
-  margin: 16px 0;
+  letter-spacing: -2px;
+  margin: 18px 0;
 }
-h2 { font-size: 25px; letter-spacing: -.4px; }
-h3 { font-size: 18px; margin-top: 30px; }
-.subtitle { color: var(--muted); font-size: 18px; }
-.panel {
+
+.hero p {
+  color: var(--gray);
+  max-width: 740px;
+  margin: 12px auto;
+}
+
+.version {
+  font-size: 13px;
+  color: var(--gray);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
   background: white;
   border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: clamp(22px, 5vw, 44px);
-  margin-bottom: 24px;
+  border-radius: 20px;
+  padding: 36px;
+  margin-bottom: 20px;
 }
-.meta { font-size: 13px; color: var(--muted); }
-.tag {
-  display: inline-block;
-  padding: 5px 14px;
-  border-radius: 30px;
-  background: #edf4ff;
+
+h2 {
+  font-size: 25px;
+  line-height: 1.4;
+  margin: 0 0 20px;
+  letter-spacing: -0.5px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 26px;
+}
+
+p, li {
+  color: #424245;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: var(--blue);
+  overflow-wrap: anywhere;
+}
+
+.number {
+  display: block;
   color: var(--blue);
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
 }
-section { scroll-margin-top: 24px; }
+
+.info {
+  background: #f5f5f7;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.modules {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.module {
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.module strong {
+  display: block;
+  font-size: 14px;
+}
+
+.module small {
+  color: var(--gray);
+}
+
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  font-weight: 600;
+  border-radius: 30px;
+  padding: 12px 24px;
+  text-decoration: none;
+  margin: 8px 4px;
+}
+
+.button:hover {
+  background: #0055d4;
+}
+
+.button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #0866ff;
+  outline-offset: 4px;
+}
+
+.deletion {
+  border-top: 4px solid var(--blue);
+}
+
 footer {
-  padding: 32px 20px;
-  border-top: 1px solid var(--line);
   text-align: center;
-  color: var(--muted);
+  padding: 40px 20px;
+  color: var(--gray);
   font-size: 13px;
 }
-@media(max-width: 600px) {
-  main { padding-top: 28px; }
-  header { padding: 16px 24px; }
-  nav { font-size: 13px; }
+
+@media(max-width: 700px) {
+  .hero {
+    padding: 45px 20px;
+  }
+
+  section {
+    padding: 24px;
+    border-radius: 16px;
+  }
+
+  .modules {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+}
+
+@media(max-width: 400px) {
+  .modules {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="brand">MASTERBREESEZ<span>.</span></div>
-  <nav>
-    <a href="#thai">ภาษาไทย</a>
-    <a href="#english">English</a>
-    <a href="#deletion">Data Deletion</a>
-  </nav>
+  <div class="nav">
+    <div class="brand">
+      MASTERBREESEZ <span>ADS OS</span>
+    </div>
+
+    <nav aria-label="เมนูหลัก">
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#data-deletion">Data Deletion</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-  <div class="hero">
-    <div class="eyebrow">TRUST &amp; PRIVACY</div>
-    <h1>Privacy Policy.</h1>
-    <p class="subtitle">
-      MASTERBREESEZ Ads OS<br>
-      Marketing Intelligence &amp; Analytics
-    </p>
-    <span class="tag">Privacy &amp; Data Protection</span>
-    <p class="meta">Version 1.0</p>
+<div class="hero">
+  <div class="eyebrow">
+    MASTERBREESEZ ADS OS
   </div>
 
-  <section class="panel" id="thai" lang="th">
-    <h2>นโยบายความเป็นส่วนตัว</h2>
+  <h1>Privacy Policy</h1>
 
-    <h3>01. เกี่ยวกับระบบ</h3>
-    <p>MASTERBREESEZ Ads OS หรือแอป G1 Dashboard Read Only
-    เป็นระบบที่อยู่ระหว่างการพัฒนาเพื่อวิเคราะห์ประสิทธิภาพ
-    การตลาดและโฆษณาของธุรกิจที่ได้รับอนุญาตให้เข้าถึงข้อมูล
-    โดยมีผู้ดูแลระบบ MASTERBREESEZ เป็นผู้ดำเนินงาน</p>
+  <p>
+    นโยบายความเป็นส่วนตัวและการคุ้มครองข้อมูลผู้ใช้งาน
+    ระบบบริหารจัดการการตลาดดิจิทัล
+    และเทคโนโลยีปัญญาประดิษฐ์
+  </p>
 
-    <h3>02. ข้อมูลที่ระบบประมวลผล</h3>
-    <p>ระบบอาจประมวลผลข้อมูลต่อไปนี้ตามสิทธิ์ที่ได้รับ:</p>
-    <ul>
-      <li>รหัสและชื่อบัญชีธุรกิจและบัญชีโฆษณา</li>
-      <li>แคมเปญ ชุดโฆษณา และรายละเอียดโฆษณา</li>
-      <li>ค่าใช้จ่าย งบประมาณ และสถิติประสิทธิภาพ</li>
-      <li>จำนวนการเริ่มสนทนาและเหตุการณ์ Conversion</li>
-      <li>สถิติกลุ่มเป้าหมายแบบรวม อายุ เพศ และพื้นที่</li>
-      <li>ข้อมูลบัญชีผู้ใช้งานระบบและสิทธิ์การเข้าถึง</li>
-      <li>ข้อมูลการจองที่ธุรกิจได้รับอนุญาตให้นำเข้า</li>
-    </ul>
-    <p>การอ่านสถิติโฆษณาไม่จำเป็นต้องเข้าถึงเนื้อหา
-    การสนทนาส่วนตัวของลูกค้า</p>
+  <p class="version">
+    Last updated: December 2, 2026 |
+    ปรับปรุงล่าสุด 2 ธันวาคม 2569
+  </p>
 
-    <h3>03. การใช้ข้อมูลจาก Meta</h3>
-    <p>ระบบมีวัตถุประสงค์ในการใช้ Meta Marketing API
-    และสิทธิ์ ads_read เพื่ออ่านข้อมูลจากบัญชีโฆษณาที่ได้รับอนุญาต
-    สำหรับการวิเคราะห์ การจัดทำรายงาน และการประเมินต้นทุนการตลาด
-    โดยปฏิบัติตามข้อกำหนดของ Meta Platform</p>
-    <p>ข้อมูลเหตุการณ์ที่ Meta รายงานจะถูกแยกออกจาก
-    ยอดจองจริงที่ธุรกิจยืนยันแล้ว</p>
+  <a class="button" href="#privacy">
+    Privacy Policy
+  </a>
 
-    <h3>04. วัตถุประสงค์และฐานการประมวลผล</h3>
-    <p>ข้อมูลใช้เพื่อจัดทำรายงาน วิเคราะห์ประสิทธิภาพ
-    ตรวจสอบความถูกต้อง และรักษาความปลอดภัยของระบบ
-    ภายใต้สิทธิ์ที่ได้รับจากเจ้าของบัญชีและฐานทางกฎหมาย
-    ที่เกี่ยวข้องตามลักษณะการประมวลผล</p>
+  <a class="button" href="#data-deletion">
+    Request Data Deletion
+  </a>
+</div>
 
-    <h3>05. การจัดเก็บและรักษาความปลอดภัย</h3>
-    <p>ระบบได้รับการออกแบบให้จัดเก็บข้อมูลในสภาพแวดล้อม
-    ที่จำกัดการเข้าถึง โดยมีเป้าหมายในการแยกสิทธิ์
-    ของแต่ละธุรกิจและเก็บข้อมูลรับรอง API ฝั่งเซิร์ฟเวอร์
-    ไม่เผยแพร่ข้อมูลรับรองหรือฐานข้อมูลผ่านเว็บไซต์สาธารณะนี้</p>
+<main class="container" id="privacy">
 
-    <h3>06. การเปิดเผยข้อมูล</h3>
-    <p>ข้อมูลจะใช้สำหรับผู้ใช้งานและธุรกิจที่มีสิทธิ์
-    ตามวัตถุประสงค์ที่กำหนด ไม่จำหน่ายข้อมูลจาก Meta
-    หรือเปิดเผยให้แก่บุคคลที่ไม่มีสิทธิ์
-    เว้นแต่มีหน้าที่ตามกฎหมาย</p>
+<section>
+  <span class="number">SECTION 01</span>
+  <h2>เกี่ยวกับระบบ | About Us</h2>
 
-    <h3>07. ระยะเวลาการเก็บรักษา</h3>
-    <p>ข้อมูลจะถูกเก็บตามระยะเวลาที่จำเป็นต่อวัตถุประสงค์
-    การให้บริการ ข้อกำหนดของ Meta สัญญาที่เกี่ยวข้อง
-    และหน้าที่ตามกฎหมาย เมื่อหมดความจำเป็นจะดำเนินการ
-    ลบหรือทำให้ไม่สามารถระบุตัวบุคคลได้ตามความเหมาะสม</p>
+  <p>
+    MASTERBREESEZ ADS OS หรือ M OS
+    เป็นระบบสนับสนุนการบริหารจัดการการตลาดดิจิทัล
+    การวิเคราะห์โฆษณา การจัดการข้อมูลลูกค้า
+    และการบริหารงานด้วยเทคโนโลยีปัญญาประดิษฐ์
+    สำหรับธุรกิจ คลินิก และองค์กรที่ได้รับอนุญาต
+  </p>
 
-    <h3>08. สิทธิของเจ้าของข้อมูล</h3>
-    <p>เจ้าของข้อมูลสามารถติดต่อเพื่อขอเข้าถึง แก้ไข ลบ
-    จำกัดการประมวลผล คัดค้าน หรือถอนความยินยอม
-    ตามสิทธิที่กฎหมายคุ้มครองข้อมูลส่วนบุคคลกำหนด</p>
+  <p>
+    นโยบายนี้ครอบคลุมฟังก์ชันที่เปิดใช้งานจริง
+    และฟังก์ชันที่อยู่ระหว่างการพัฒนา
+    ซึ่งจะเปิดใช้งานเมื่อได้รับสิทธิ์และผ่าน
+    การตรวจสอบที่เกี่ยวข้องแล้วเท่านั้น
+  </p>
 
-    <h3>09. การปรับปรุงนโยบาย</h3>
-    <p>นโยบายนี้อาจได้รับการปรับปรุงให้สอดคล้องกับ
-    การดำเนินงานจริงของระบบและข้อกำหนดที่เกี่ยวข้อง
-    โดยเผยแพร่ฉบับล่าสุดผ่านเว็บไซต์นี้</p>
-  </section>
+  <div class="info">
+    <strong>Service Provider | ผู้ให้บริการ</strong>
 
-  <section class="panel" id="english" lang="en">
-    <h2>Privacy Policy</h2>
+    <p>
+      MASTERBREESEZ ADS OS<br>
+      ผู้รับผิดชอบ: [ระบุชื่อบุคคลหรือนิติบุคคล]<br>
+      ที่อยู่: [ระบุที่อยู่สำหรับติดต่อ]<br>
+      Email:
+      <a href="mailto:masterbreesez@gmail.com">
+        masterbreesez@gmail.com
+      </a>
+    </p>
+  </div>
+</section>
 
-    <h3>01. About the Application</h3>
-    <p>MASTERBREESEZ Ads OS, also associated with the Meta
-    application G1 Dashboard Read Only, is a marketing
-    analytics system under development for authorized
-    businesses and advertising accounts. It is operated
-    by the MASTERBREESEZ system administrator.</p>
+<section>
+  <span class="number">SECTION 02</span>
+  <h2>ขอบเขตการให้บริการ | Services</h2>
 
-    <h3>02. Information Processed</h3>
-    <p>Subject to authorization and available functionality,
-    the application may process:</p>
-    <ul>
-      <li>Business and advertising account identifiers.</li>
-      <li>Campaign, ad set, and advertisement information.</li>
-      <li>Advertising expenditure, budgets, and performance.</li>
-      <li>Messaging conversation counts and conversion events.</li>
-      <li>Aggregated demographic and geographic statistics.</li>
-      <li>Application user accounts and access permissions.</li>
-      <li>Authorized business booking records.</li>
-    </ul>
-    <p>Reading advertising performance statistics does not
-    require access to private customer message contents.</p>
+  <div class="modules">
 
-    <h3>03. Meta Platform Data</h3>
-    <p>The application is intended to use the Meta Marketing
-    API and ads_read permission to retrieve information
-    from authorized advertising accounts for reporting,
-    performance analysis, and marketing cost evaluation,
-    subject to Meta Platform Terms and applicable policies.</p>
-    <p>Meta-reported conversion events are distinguished from
-    independently verified business bookings.</p>
+    <div class="module">
+      <strong>Meta Marketing API</strong>
+      <small>วิเคราะห์และบริหารโฆษณา</small>
+    </div>
 
-    <h3>04. Purpose and Legal Basis</h3>
-    <p>Information is processed for advertising analytics,
-    reporting, reconciliation, administration, and security.
-    Processing is subject to account authorization and
-    applicable lawful grounds, depending on the nature of
-    the information and the relevant business relationship.</p>
+    <div class="module">
+      <strong>Facebook Pages API</strong>
+      <small>จัดการข้อมูลหน้าเพจ</small>
+    </div>
 
-    <h3>05. Data Storage and Security</h3>
-    <p>The system is designed for restricted-access data
-    storage, business-specific permissions, and server-side
-    API credential handling. API credentials and private
-    business databases are not intended to be published
-    on this public policy website.</p>
+    <div class="module">
+      <strong>Messenger API</strong>
+      <small>รับและตอบข้อความ</small>
+    </div>
 
-    <h3>06. Data Sharing</h3>
-    <p>Data is intended for authorized users and businesses.
-    Meta Platform Data will not be sold or disclosed to
-    unauthorized parties, except where disclosure is
-    required by applicable law.</p>
+    <div class="module">
+      <strong>Instagram API</strong>
+      <small>ข้อมูลบัญชีและข้อความ</small>
+    </div>
 
-    <h3>07. Data Retention</h3>
-    <p>Information is retained only as necessary for the
-    stated purposes, applicable Meta requirements,
-    contractual obligations, and legal requirements.
-    Information that is no longer required will be deleted
-    or anonymized as appropriate.</p>
+    <div class="module">
+      <strong>WhatsApp Business</strong>
+      <small>การสื่อสารทางธุรกิจ</small>
+    </div>
 
-    <h3>08. Data Subject Rights</h3>
-    <p>Individuals may request access, correction, deletion,
-    restriction, objection, or withdrawal of consent,
-    subject to applicable data protection law.</p>
+    <div class="module">
+      <strong>Lead Management</strong>
+      <small>บริหารข้อมูลลูกค้า</small>
+    </div>
 
-    <h3>09. Policy Updates</h3>
-    <p>This policy may be updated to reflect changes in
-    actual application functionality, data processing
-    practices, and applicable requirements. The latest
-    version will be published on this website.</p>
-  </section>
+    <div class="module">
+      <strong>Meta Ads MCP</strong>
+      <small>เชื่อมเครื่องมือจัดการโฆษณากับ AI</small>
+    </div>
 
-  <section class="panel" id="deletion">
-    <div class="eyebrow">DATA RIGHTS</div>
-    <h2>Data Deletion Instructions</h2>
-    <h3>ขั้นตอนการขอลบข้อมูล</h3>
-    <ol>
-      <li>ติดต่อผู้ดูแลระบบผ่านอีเมลด้านล่าง</li>
-      <li>ระบุหัวข้อ MASTERBREESEZ Data Deletion Request</li>
-      <li>ระบุบัญชีหรือข้อมูลที่ต้องการให้ลบ</li>
-      <li>ผู้ดูแลจะตรวจสอบตัวตนและสิทธิของผู้ร้องขอ</li>
-      <li>ดำเนินการลบข้อมูลตามขอบเขตที่เกี่ยวข้อง
-      และแจ้งผลการดำเนินการ โดยคำนึงถึงหน้าที่ตามกฎหมาย</li>
-    </ol>
+    <div class="module">
+      <strong>Website Integration</strong>
+      <small>แสดงเนื้อหาที่ได้รับอนุญาต</small>
+    </div>
 
-    <h3 lang="en">How to Request Data Deletion</h3>
-    <ol lang="en">
-      <li>Contact the system administrator using the email below.</li>
-      <li>Use the subject MASTERBREESEZ Data Deletion Request.</li>
-      <li>Identify the account or information to be deleted.</li>
-      <li>The administrator will verify identity and authorization.</li>
-      <li>Eligible data will be deleted and the outcome
-      communicated, subject to applicable legal obligations.</li>
-    </ol>
-    <p>Do not include passwords, access tokens, or confidential
-    credentials in your request.</p>
-    <p>การเพิกถอนสิทธิ์แอปผ่าน Meta เป็นการหยุดสิทธิ์เข้าถึง
-    แต่ไม่ได้หมายความว่าข้อมูลที่เคยจัดเก็บจะถูกลบโดยอัตโนมัติ
-    จึงสามารถส่งคำขอลบข้อมูลเพิ่มเติมได้</p>
-    <p lang="en">Revoking Meta application access stops authorized
-    access but does not automatically delete previously
-    stored data. A separate deletion request may be submitted.</p>
-  </section>
+    <div class="module">
+      <strong>AI Analytics</strong>
+      <small>วิเคราะห์และสนับสนุนการตัดสินใจ</small>
+    </div>
 
-  <section class="panel" id="contact">
-    <div class="eyebrow">CONTACT</div>
-    <h2>Contact &amp; Support</h2>
-    <p>MASTERBREESEZ Ads OS<br>
-    System Administrator<br>
-    Thailand</p>
-    <p>Email: Masterbreesez@gmail.com</p>
-    <p>สำหรับคำถามเกี่ยวกับความเป็นส่วนตัว
-    สิทธิของเจ้าของข้อมูล และการขอลบข้อมูล</p>
-    <p lang="en">For privacy inquiries, data subject rights,
-    and data deletion requests.</p>
-  </section>
+    <div class="module">
+      <strong>Google Sheets</strong>
+      <small>เชื่อมข้อมูลรายงานธุรกิจ</small>
+    </div>
+
+    <div class="module">
+      <strong>CRM</strong>
+      <small>บริหารความสัมพันธ์ลูกค้า</small>
+    </div>
+
+    <div class="module">
+      <strong>Multi-Clinic Access</strong>
+      <small>กำหนดสิทธิ์แยกตามองค์กร</small>
+    </div>
+
+  </div>
+
+  <p>
+    การเชื่อมต่อบริการภายนอกจะขึ้นอยู่กับสิทธิ์
+    ที่ผู้ดูแลธุรกิจอนุญาตและข้อกำหนดของแต่ละแพลตฟอร์ม
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 03</span>
+  <h2>ข้อมูลที่เก็บรวบรวม | Data Collection</h2>
+
+  <h3>3.1 ข้อมูลผู้ใช้งาน</h3>
+  <ul>
+    <li>ชื่อ อีเมล และข้อมูลติดต่อที่จำเป็น</li>
+    <li>ข้อมูลบัญชีผู้ใช้งานและบทบาท</li>
+    <li>ชื่อธุรกิจ คลินิก และสาขา</li>
+    <li>สิทธิ์และประวัติการใช้งานระบบ</li>
+  </ul>
+
+  <h3>3.2 ข้อมูลโฆษณา</h3>
+  <ul>
+    <li>รหัสและชื่อบัญชีโฆษณา</li>
+    <li>Campaign ID, Ad Set ID และ Ad ID</li>
+    <li>งบประมาณและค่าใช้จ่ายโฆษณา</li>
+    <li>ผลลัพธ์และต้นทุนต่อผลลัพธ์</li>
+    <li>การแสดงผล การเข้าถึง และการคลิก</li>
+    <li>ข้อมูลกลุ่มเป้าหมายที่ได้รับอนุญาต</li>
+    <li>รูปภาพ วิดีโอ และข้อความโฆษณา</li>
+    <li>สถานะและประวัติการจัดการโฆษณา</li>
+  </ul>
+
+  <h3>3.3 ข้อมูลหน้าเพจและคอนเทนต์</h3>
+  <ul>
+    <li>Page ID และชื่อเพจ</li>
+    <li>ข้อมูลโปรไฟล์ธุรกิจ</li>
+    <li>โพสต์ รูปภาพ วิดีโอ และแคปชั่น</li>
+    <li>จำนวนผู้ติดตามและการมีส่วนร่วม</li>
+    <li>ความคิดเห็นที่ได้รับอนุญาต</li>
+  </ul>
+
+  <h3>3.4 ข้อมูลการสนทนา</h3>
+  <ul>
+    <li>รหัสผู้ส่งและรหัสบทสนทนา</li>
+    <li>ข้อมูลโปรไฟล์ที่ได้รับอนุญาต</li>
+    <li>ข้อความและไฟล์แนบที่จำเป็น</li>
+    <li>วันและเวลาการสนทนา</li>
+    <li>สถานะการรับส่งข้อความ</li>
+    <li>เจ้าหน้าที่ผู้รับผิดชอบ</li>
+    <li>ข้อมูลอ้างอิงแหล่งที่มาของข้อความ</li>
+  </ul>
+
+  <h3>3.5 ข้อมูลลูกค้าและ CRM</h3>
+  <ul>
+    <li>ชื่อและข้อมูลติดต่อที่ลูกค้าให้ไว้</li>
+    <li>ข้อมูลจากแบบฟอร์ม Lead Ads</li>
+    <li>ข้อมูลการติดตามและการนัดหมาย</li>
+    <li>สถานะลูกค้าและการจอง</li>
+    <li>ข้อมูลการเข้าใช้บริการที่จำเป็น</li>
+    <li>ข้อมูลธุรกรรมที่ได้รับอนุญาต</li>
+  </ul>
+
+  <p>
+    ระบบมีนโยบายจำกัดการเก็บข้อมูล
+    เฉพาะที่จำเป็นต่อวัตถุประสงค์การให้บริการ
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 04</span>
+  <h2>วัตถุประสงค์ | Use of Information</h2>
+
+  <ul>
+    <li>วิเคราะห์และจัดทำรายงานการตลาด</li>
+    <li>บริหารงบประมาณและประสิทธิภาพโฆษณา</li>
+    <li>จัดการโฆษณาตามคำสั่งที่ได้รับอนุญาต</li>
+    <li>วิเคราะห์โพสต์และคอนเทนต์</li>
+    <li>แสดงเนื้อหาสาธารณะบนเว็บไซต์ธุรกิจ</li>
+    <li>รวมข้อความจากหลายเพจและหลายสาขา</li>
+    <li>สนับสนุนการตอบแชทและติดตามลูกค้า</li>
+    <li>บริหารข้อมูลลูกค้าและสถานะการขาย</li>
+    <li>วิเคราะห์ยอดจองและยอดขาย</li>
+    <li>สนับสนุนการทำงานด้วย AI</li>
+    <li>ตรวจสอบและรักษาความปลอดภัยระบบ</li>
+    <li>ปฏิบัติตามกฎหมายที่เกี่ยวข้อง</li>
+  </ul>
+</section>
+
+<section>
+  <span class="number">SECTION 05</span>
+  <h2>การเชื่อมต่อ Meta | Meta Platform Data</h2>
+
+  <p>
+    ระบบจะเข้าถึงข้อมูลผ่าน API
+    และกระบวนการยืนยันตัวตนที่ได้รับอนุญาตจาก Meta
+    โดยจำกัดการเข้าถึงตามสิทธิ์ของผู้ใช้งาน
+    และทรัพย์สินทางธุรกิจที่เกี่ยวข้อง
+  </p>
+
+  <p>
+    ระบบไม่ขอรหัสผ่าน Facebook
+    เพื่อใช้แทนการยืนยันตัวตนของ Meta
+    และไม่ขายหรือให้เช่าข้อมูลจาก Meta
+    แก่บุคคลภายนอก
+  </p>
+
+  <p>
+    การเก็บรวบรวม การเข้าถึง และการใช้ข้อมูล
+    ต้องเป็นไปตามข้อกำหนดของ Meta Platform Terms,
+    Developer Policies และนโยบายของผลิตภัณฑ์ที่เกี่ยวข้อง
+  </p>
+
+  <a href="https://developers.facebook.com/terms/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Meta Platform Terms
+  </a>
+</section>
+
+<section>
+  <span class="number">SECTION 06</span>
+  <h2>การใช้งาน AI | Artificial Intelligence</h2>
+
+  <p>
+    ระบบอาจใช้บริการ AI เพื่อวิเคราะห์ข้อมูลการตลาด
+    สรุปรายงาน ร่างข้อความ และสนับสนุนการตัดสินใจ
+    เมื่อได้รับอนุญาตตามข้อกำหนดที่เกี่ยวข้อง
+  </p>
+
+  <p>
+    การส่งข้อมูลไปยังผู้ให้บริการ AI ภายนอก
+    ต้องผ่านการตรวจสอบฐานทางกฎหมาย
+    ความจำเป็น และเงื่อนไขของแพลตฟอร์มต้นทางก่อน
+  </p>
+
+  <p>
+    ระบบมีนโยบายไม่ใช้ข้อมูลจาก Meta
+    เพื่อฝึกหรือปรับแต่งโมเดล AI
+    และไม่เปิดเผยข้อมูลสุขภาพหรือข้อมูลส่วนบุคคล
+    แก่บริการ AI ที่ไม่ได้รับอนุญาต
+  </p>
+
+  <p>
+    คำแนะนำจาก AI เป็นเพียงเครื่องมือสนับสนุน
+    ไม่ใช่คำวินิจฉัยทางการแพทย์
+    และไม่สามารถทดแทนบุคลากรทางการแพทย์ได้
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 07</span>
+  <h2>การแยกข้อมูลองค์กร | Data Isolation</h2>
+
+  <p>
+    ระบบได้รับการออกแบบเพื่อแยกข้อมูล
+    ระหว่างธุรกิจ คลินิก และสาขา
+    ผู้ใช้งานจะได้รับสิทธิ์เฉพาะข้อมูล
+    ภายในขอบเขตที่ได้รับอนุญาต
+  </p>
+
+  <p>
+    ก่อนเปิดให้บริการแก่ลูกค้าภายนอก
+    ระบบต้องผ่านการตรวจสอบการควบคุมสิทธิ์
+    และมาตรการป้องกันการเข้าถึงข้อมูลข้ามองค์กร
+  </p>
+
+  <p>
+    ห้ามนำข้อมูลของธุรกิจหนึ่งไปเปิดเผย
+    หรือให้ธุรกิจอื่นเข้าถึงโดยไม่มีสิทธิ์
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 08</span>
+  <h2>การจัดการโฆษณาและข้อความ</h2>
+
+  <p>
+    การสร้าง แก้ไข เปิด ปิด หรือปรับงบโฆษณา
+    จะอยู่ภายใต้สิทธิ์ที่ผู้ดูแลธุรกิจอนุญาต
+  </p>
+
+  <p>
+    การรับส่งข้อความผ่าน Messenger,
+    Instagram และ WhatsApp Business
+    ต้องเป็นไปตามข้อกำหนดของแต่ละแพลตฟอร์ม
+    รวมถึงเงื่อนไขระยะเวลาการตอบข้อความ
+    และการส่งข้อความทางการตลาด
+  </p>
+
+  <p>
+    ระบบจะไม่นำสิทธิ์การเข้าถึงข้อความ
+    ไปใช้ส่งข้อความรบกวน
+    หรือสื่อสารโดยฝ่าฝืนนโยบายแพลตฟอร์ม
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 09</span>
+  <h2>ความปลอดภัย | Data Security</h2>
+
+  <p>
+    มาตรการที่กำหนดให้ระบบดำเนินการ
+    ก่อนเปิดใช้ฟังก์ชันที่เกี่ยวข้อง ได้แก่
+  </p>
+
+  <ul>
+    <li>การเข้ารหัสข้อมูลระหว่างรับส่ง</li>
+    <li>จัดเก็บ Token และ API Key อย่างปลอดภัย</li>
+    <li>ควบคุมสิทธิ์ตามบทบาทผู้ใช้งาน</li>
+    <li>ตรวจสอบสิทธิ์จากฝั่งเซิร์ฟเวอร์</li>
+    <li>แยกข้อมูลแต่ละองค์กร</li>
+    <li>บันทึกประวัติการดำเนินงาน</li>
+    <li>ระงับและเพิกถอนสิทธิ์เมื่อสิ้นสุดบริการ</li>
+    <li>ตรวจสอบและรับมือเหตุข้อมูลรั่วไหล</li>
+  </ul>
+</section>
+
+<section>
+  <span class="number">SECTION 10</span>
+  <h2>การเปิดเผยข้อมูล | Data Sharing</h2>
+
+  <p>
+    ข้อมูลอาจได้รับการประมวลผลโดยผู้ให้บริการ
+    ที่จำเป็นต่อการให้บริการ เช่น ผู้ให้บริการเซิร์ฟเวอร์
+    ฐานข้อมูล ระบบ API และบริการ AI
+    ภายใต้ข้อกำหนดและสิทธิ์ที่เกี่ยวข้อง
+  </p>
+
+  <p>
+    การเปิดเผยข้อมูลต้องจำกัดตามความจำเป็น
+    และมีมาตรการคุ้มครองข้อมูลที่เหมาะสม
+  </p>
+
+  <p>
+    รายชื่อผู้ประมวลผลข้อมูลและประเทศที่จัดเก็บ:
+    [ระบุผู้ให้บริการที่ใช้งานจริง]
+  </p>
+
+  <p>
+    หากมีการโอนข้อมูลไปต่างประเทศ
+    จะต้องดำเนินการตามหลักเกณฑ์ของกฎหมาย
+    คุ้มครองข้อมูลส่วนบุคคลที่เกี่ยวข้อง
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 11</span>
+  <h2>ฐานทางกฎหมายและการเก็บรักษาข้อมูล</h2>
+
+  <p>
+    การประมวลผลข้อมูลจะใช้ฐานทางกฎหมาย
+    ที่เหมาะสมกับแต่ละวัตถุประสงค์ เช่น
+    การปฏิบัติตามสัญญา ความยินยอม
+    ประโยชน์โดยชอบด้วยกฎหมาย
+    หรือการปฏิบัติตามหน้าที่ทางกฎหมาย
+  </p>
+
+  <h3>Data Retention | ระยะเวลาจัดเก็บ</h3>
+
+  <ul>
+    <li>
+      ข้อมูลบัญชีผู้ใช้งาน:
+      [ระบุระยะเวลาจริง]
+    </li>
+    <li>
+      ข้อมูลโฆษณาและรายงาน:
+      [ระบุระยะเวลาจริง]
+    </li>
+    <li>
+      ข้อมูลแชทและ CRM:
+      [ระบุระยะเวลาจริง]
+    </li>
+    <li>
+      ประวัติการใช้งานระบบและข้อมูลสำรอง:
+      [ระบุระยะเวลาจริง]
+    </li>
+  </ul>
+
+  <p>
+    เมื่อหมดความจำเป็นหรือสิ้นสุดระยะเวลาจัดเก็บ
+    ข้อมูลจะถูกลบ ทำลาย หรือทำให้ไม่สามารถ
+    ระบุตัวบุคคลได้ตามข้อกำหนดที่เกี่ยวข้อง
+    เว้นแต่มีเหตุอันชอบด้วยกฎหมายให้เก็บรักษาต่อ
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 12</span>
+  <h2>ข้อมูลสุขภาพและข้อมูลอ่อนไหว</h2>
+
+  <p>
+    MASTERBREESEZ ADS OS เป็นระบบบริหารการตลาด
+    ไม่ใช่ระบบเวชระเบียนทางการแพทย์
+  </p>
+
+  <p>
+    หากข้อมูลสุขภาพหรือข้อมูลอ่อนไหวปรากฏ
+    ในบทสนทนาของลูกค้า การประมวลผลต้องมี
+    ฐานทางกฎหมายเฉพาะที่เหมาะสม
+    และมาตรการป้องกันเพิ่มเติม
+  </p>
+
+  <p>
+    ระบบมีนโยบายไม่ส่งข้อมูลสุขภาพ
+    รายละเอียดการรักษา ประวัติทางการแพทย์
+    หรือข้อมูลอ่อนไหวที่ต้องห้าม
+    ไปยัง Meta Pixel, Conversions API
+    หรือเครื่องมือโฆษณาอื่นของ Meta
+  </p>
+</section>
+
+<section>
+  <span class="number">SECTION 13</span>
+  <h2>สิทธิ์ของเจ้าของข้อมูล | User Rights</h2>
+
+  <p>
+    เจ้าของข้อมูลสามารถใช้สิทธิ์ตาม
+    พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล
+    พ.ศ. 2562 และกฎหมายที่เกี่ยวข้อง
+    ภายใต้เงื่อนไขที่กฎหมายกำหนด
+  </p>
+
+  <ul>
+    <li>ขอเข้าถึงและรับสำเนาข้อมูล</li>
+    <li>ขอแก้ไขข้อมูลให้ถูกต้อง</li>
+    <li>ขอลบหรือทำลายข้อมูล</li>
+    <li>ขอระงับการใช้ข้อมูล</li>
+    <li>คัดค้านการประมวลผลข้อมูล</li>
+    <li>ถอนความยินยอม</li>
+    <li>ขอรับและโอนย้ายข้อมูล</li>
+    <li>ร้องเรียนต่อหน่วยงานที่มีอำนาจ</li>
+  </ul>
+
+  <p>
+    กรณีข้อมูลอยู่ภายใต้การควบคุมของคลินิก
+    หรือองค์กรที่ใช้บริการ M OS
+    ผู้ให้บริการจะประสานงานกับผู้ควบคุมข้อมูล
+    เพื่อดำเนินการตามคำขอที่เกี่ยวข้อง
+  </p>
+</section>
+
+<section class="deletion" id="data-deletion">
+  <span class="number">SECTION 14</span>
+  <h2>User Data Deletion Instructions</h2>
+
+  <p>
+    คำแนะนำในการขอลบข้อมูลผู้ใช้งาน
+    MASTERBREESEZ ADS OS
+  </p>
+
+  <h3>ขั้นตอนที่ 1 — ส่งคำขอลบข้อมูล</h3>
+
+  <p>
+    ส่งคำขอผ่านอีเมล
+    <a href="mailto:masterbreesez@gmail.com">
+      masterbreesez@gmail.com
+    </a>
+  </p>
+
+  <div class="info">
+    <strong>หัวข้ออีเมล</strong>
+    <p>
+      Data Deletion Request -
+      MASTERBREESEZ ADS OS
+    </p>
+  </div>
+
+  <h3>ขั้นตอนที่ 2 — ระบุข้อมูลที่จำเป็น</h3>
+
+  <ul>
+    <li>ชื่อผู้ใช้งาน</li>
+    <li>อีเมลที่เกี่ยวข้องกับบัญชี</li>
+    <li>ชื่อธุรกิจหรือเพจที่เกี่ยวข้อง หากมี</li>
+    <li>ประเภทข้อมูลที่ต้องการลบ</li>
+    <li>รายละเอียดคำขอเพิ่มเติม</li>
+  </ul>
+
+  <p>
+    ไม่ต้องส่งรหัสผ่าน Access Token,
+    API Key หรือข้อมูลสุขภาพเพื่อยื่นคำขอ
+  </p>
+
+  <h3>ขั้นตอนที่ 3 — ตรวจสอบและลบข้อมูล</h3>
+
+  <p>
+    ผู้ให้บริการจะตรวจสอบตัวตนและสิทธิ์ของผู้ร้องขอ
+    และดำเนินการตามคำขอภายในระยะเวลา
+    ที่กฎหมายและข้อกำหนดของแพลตฟอร์มกำหนด
+  </p>
+
+  <p>
+    ขอบเขตการลบอาจครอบคลุมข้อมูลบัญชีผู้ใช้
+    ข้อมูลการเชื่อมต่อแพลตฟอร์ม
+    ข้อมูลส่วนบุคคลใน CRM และสำเนาข้อมูล
+    ที่อยู่ภายใต้การควบคุมของระบบ
+  </p>
+
+  <h3>ขั้นตอนที่ 4 — แจ้งผลการดำเนินการ</h3>
+
+  <p>
+    เมื่อดำเนินการแล้ว ผู้ให้บริการจะแจ้งผล
+    ผ่านช่องทางติดต่อของผู้ร้องขอ
+    หากมีข้อมูลที่ต้องเก็บรักษาตามกฎหมาย
+    จะแจ้งข้อจำกัดและเหตุผลตามความเหมาะสม
+  </p>
+
+  <h3>การยกเลิกสิทธิ์ Meta</h3>
+
+  <p>
+    ผู้ใช้งานสามารถยกเลิกการเชื่อมต่อ
+    ผ่านการตั้งค่า Facebook หรือ Meta Business
+    เพื่อป้องกันการเข้าถึงข้อมูลใหม่
+  </p>
+
+  <p>
+    หากต้องการลบข้อมูลเดิมที่จัดเก็บบน M OS
+    ให้ส่งคำขอเพิ่มเติมตามขั้นตอนด้านบน
+  </p>
+
+  <p>
+    การลบข้อมูลใน M OS ไม่ได้ลบข้อมูลต้นฉบับ
+    บน Facebook, Instagram หรือ WhatsApp โดยอัตโนมัติ
+  </p>
+
+  <div class="info" lang="en">
+    <h3>English Data Deletion Instructions</h3>
+
+    <p>
+      To request deletion of your personal data
+      from MASTERBREESEZ ADS OS, email
+      masterbreesez@gmail.com with the subject
+      "Data Deletion Request - MASTERBREESEZ ADS OS".
+    </p>
+
+    <p>
+      Provide your account email, business or
+      Page name if applicable, and the scope
+      of your deletion request. Do not provide
+      passwords, access tokens or medical data.
+    </p>
+
+    <p>
+      We will verify your identity and authority,
+      process the request in accordance with
+      applicable laws and platform requirements,
+      and notify you of the outcome.
+    </p>
+
+    <p>
+      You may also revoke the application's
+      permissions through your Meta account
+      or business settings.
+    </p>
+  </div>
+
+  <a class="button"
+     href="mailto:masterbreesez@gmail.com?subject=Data%20Deletion%20Request%20-%20MASTERBREESEZ%20ADS%20OS">
+    Request Data Deletion | ขอให้ลบข้อมูล
+  </a>
+</section>
+
+<section>
+  <span class="number">SECTION 15</span>
+  <h2>Privacy Policy — English Summary</h2>
+
+  <div lang="en">
+
+    <p>
+      MASTERBREESEZ ADS OS is a digital marketing
+      and business management platform designed
+      to support authorized businesses.
+    </p>
+
+    <p>
+      Depending on enabled features and permissions,
+      the application may process advertising data,
+      Page content, business messages, account
+      information, lead information and CRM records.
+    </p>
+
+    <p>
+      Information is processed for authorized
+      advertising management, analytics, reporting,
+      customer relationship management and business
+      communications.
+    </p>
+
+    <p>
+      Access to Meta data is subject to applicable
+      Meta Platform Terms and Developer Policies.
+      We do not sell Meta Platform Data or use it
+      to train AI models.
+    </p>
+
+    <p>
+      External AI processing is subject to applicable
+      legal, contractual and platform requirements.
+      Sensitive medical information must not be
+      transmitted to Meta advertising tools.
+    </p>
+
+    <p>
+      The platform is designed to restrict data
+      access to authorized users and organizations.
+      New features must undergo appropriate
+      security and permission testing before
+      production deployment.
+    </p>
+
+    <p>
+      Users may request access, correction or
+      deletion of personal information, subject
+      to applicable laws, by contacting
+      masterbreesez@gmail.com.
+    </p>
+
+    <p>
+      Please refer to the Thai sections of this
+      policy for detailed information regarding
+      data processing, retention, user rights
+      and deletion procedures.
+    </p>
+
+  </div>
+</section>
+
+<section id="contact">
+  <span class="number">SECTION 16</span>
+  <h2>ช่องทางติดต่อ | Contact</h2>
+
+  <p>
+    หากมีคำถามเกี่ยวกับนโยบายความเป็นส่วนตัว
+    การเข้าถึงข้อมูล การเพิกถอนสิทธิ์
+    หรือการขอลบข้อมูล สามารถติดต่อได้ที่
+  </p>
+
+  <div class="info">
+    <strong>MASTERBREESEZ ADS OS</strong>
+
+    <p>
+      Email:
+      <a href="mailto:masterbreesez@gmail.com">
+        masterbreesez@gmail.com
+      </a>
+    </p>
+  </div>
+
+  <p>
+    ผู้ให้บริการอาจปรับปรุงนโยบายนี้
+    ให้สอดคล้องกับการเปลี่ยนแปลงของบริการ
+    กฎหมาย และข้อกำหนดของแพลตฟอร์ม
+    โดยจะเผยแพร่ฉบับล่าสุดบนเว็บไซต์นี้
+  </p>
+</section>
+
 </main>
 
 <footer>
-  MASTERBREESEZ Ads OS — Privacy &amp; Data Protection
-  <br>
-  Independent application. Not affiliated with or endorsed by Meta.
+  <strong>MASTERBREESEZ ADS OS</strong>
+
+  <p>
+    Marketing Intelligence & Business Management
+  </p>
+
+  <p>
+    <a href="#privacy">Privacy Policy</a>
+    &nbsp; | &nbsp;
+    <a href="#data-deletion">Data Deletion</a>
+    &nbsp; | &nbsp;
+    <a href="#contact">Contact</a>
+  </p>
+
+  <p>
+    © 2026 MASTERBREESEZ ADS OS.
+    All rights reserved.
+  </p>
 </footer>
 
 </body>
